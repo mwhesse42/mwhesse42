@@ -1,28 +1,35 @@
 # Mike Hesse
 
-**Principal Engineer · Agentic AI for Enterprise & Regulated Industries · Engineer + Business (BSc CS, BComm)**
-Calgary, Alberta
+**Agentic AI Engineering**  
+Staff Engineer & Team Lead at Provision Analytics · Principal Consultant at Bedrock IT  
+Calgary, Alberta · BSc Computer Science, BComm
 
-I've spent 20+ years building software where mistakes are expensive: pipelines, mining, energy, clinical trials, banking and education. I trained in both computer science and commerce, so I start with the business problem and work back to the architecture.
+I practice agentic AI engineering: a new way to build software, held to the same standards. I've spent nearly 25 years solving technical and business problems, building software where mistakes are expensive: pipelines, mining, energy, clinical trials, telecom, banking and education. I trained in both computer science and commerce, so I start with the business problem and work back to the architecture.
 
-My focus now is bringing agentic AI into that kind of environment responsibly. That means building with Claude Code and Codex inside multi-agent workflows, and setting the guardrails teams need to ship that way safely: architecture, review, automated testing and deployment risk analysis.
+My focus now is bringing agentic AI into that kind of environment responsibly. That means building with Claude Code inside multi-agent workflows, and setting the guardrails teams need to ship that way safely: architecture, review, automated testing and deployment risk analysis.
 
 Most of my client work lives in private repositories, so this profile is where I'm starting to share the patterns and tooling behind it.
 
 ## What I'm doing now
 
-**Provision** · Senior Developer — Agentic AI Engineering · Sept 2026 – Present
+**Provision Analytics** · Staff Engineer & Team Lead · Sept 2026 – Present
 
-I designed and run a 13-step agentic delivery pipeline that takes a ticket to a reviewed, human-approved change:
+I lead the team and help set our technical direction. On my own work I go fully agentic: agents do the building through a workflow I designed, and I direct it and sign off on every result.
 
-- **Spec and intake gate.** The ticket's asks are quoted word for word, conflicts are listed, and bug-vs-feature is decided before any code is written.
-- **Baseline vs change.** Each story runs on isolated Git worktrees beside a baseline stack pinned to its branch point, with its own ports and databases, so several stories can run in parallel.
-- **Evidence-gated tests.** A new test only counts if it fails on the unfixed code for the right reason.
-- **Fresh-context agents.** Separate review, refactor, QA and exploratory-browser agents, each scoped to the tools and model the task needs. Reviewers start from the ticket, not the diff.
-- **Human hand-back.** Nothing is committed until a person has clicked through the change.
-- **Process change control.** Every failure is logged against the stage that should have caught it, process versions are frozen until proven, and a scheduled retro recommends changes. Each rule in the process traces back to a real incident.
+- **Specs first.** Work starts from a written spec the team can review, before any code is written.
+- **Tests as evidence.** A new test only counts if it fails on the unfixed code for the right reason.
+- **Fresh-context review.** Separate agents review the change without having written it.
+- **Human sign-off.** Nothing is committed until a person has checked the change.
 
 Stack: React · C# / .NET · Azure · Kubernetes · Docker · Playwright
+
+**Bedrock IT Ltd.** · Founder & Principal Consultant · 2006 – Present
+
+My consulting company: full-stack custom software, from C#/.NET back ends on AWS and Azure to React and TypeScript front ends, plus helping teams adopt agentic AI development. It's also where side projects like the MCP server below get built.
+
+## Work with me
+
+Through Bedrock IT I take on selected consulting work: full-stack custom software on C#/.NET and React, and helping teams adopt agentic AI development: written specs, tests first, and agent review before human approval. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/mwhesse/).
 
 ## Projects
 
@@ -31,14 +38,14 @@ Stack: React · C# / .NET · Azure · Kubernetes · Docker · Playwright
 ## How I work
 
 - **Treat the AI workflow as a system.** Measure where it fails, fix the stage that should have caught it, and only change the process when the evidence says so.
-- **Lead the adoption, not just the tooling.** I help teams change how they build with AI: workflows, review standards, and the trust model between people and agents.
+- **Bring the team along.** As a team lead I care about how we build with AI, not just the tooling: workflows, review standards, and the trust model between people and agents.
 - **Architecture first, AI for throughput.** Agents write code quickly, so the system design has to be clear enough to keep them on track.
 - **Tests are the contract.** TDD with 80–90%+ backend coverage on most of my projects, and now AI-generated test suites with a human reviewing them.
-- **Talk to the business.** I translate operational problems into working software through iterative delivery.
+- **Talk to the business.** I work with stakeholders to turn operational problems into clear, buildable work and deliver it iteratively.
 
 ## Core technologies
 
-- **AI engineering:** Claude Code, Codex, Anthropic API, multi-agent workflows
+- **AI engineering:** Claude Code, Anthropic API, multi-agent workflows
 - **Application:** C# / .NET, TypeScript, React, Node.js, PostgreSQL
 - **Cloud & infra:** AWS (Lambda, CDK, Cognito, Aurora), Azure, Kubernetes, Docker
 - **Quality:** Playwright, TDD, CI/CD
@@ -47,12 +54,12 @@ AWS Solutions Architect – Associate · AWS Developer – Associate · AWS Clou
 
 ## Selected work
 
-- **CovarsaDx: TrialPath.** Led the architecture of a cloud clinical trial management platform and brought Claude Code into the team's daily delivery.
-- **Nutrien: Minesight.** Backend lead for an offline-capable mine-operations app running across multiple potash mines.
+- **CovarsaDx: TrialPath.** Led the architecture of a cloud clinical trial management platform and introduced AI-assisted development (ChatGPT and Claude) into the team's delivery.
+- **Nutrien: Minesight.** Backend lead, with some front-end work, on an offline-capable mine-operations app running across multiple potash mines.
 - **TC Energy: Feature Assessment simulator.** Serverless HPC design that fans pipeline integrity simulations out across AWS.
 - **Shaw Communications: shaw.ca.** Architected the microservices foundation for Shaw's digital eCommerce experience.
 - **Calgary Board of Education: Iris.** Teaching and learning platform reaching 120,000 students and 23,000 teachers.
 
 ## Connect
 
-[LinkedIn](https://linkedin.com/in/mwhesse)
+[LinkedIn](https://www.linkedin.com/in/mwhesse/)
