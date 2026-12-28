@@ -2,13 +2,16 @@
 
 **Agentic AI Engineering**  
 Staff Engineer & Team Lead at Provision Analytics · Principal Consultant at Bedrock IT  
-Calgary, Alberta · BSc Computer Science, BComm
+Calgary, Alberta · BSc Computer Science, BComm · ex-Thoughtworks
 
-I practice agentic AI engineering: a new way to build software, held to the same standards. I've spent nearly 25 years solving technical and business problems, building software where mistakes are expensive: pipelines, mining, energy, clinical trials, telecom, banking and education. I trained in both computer science and commerce, so I start with the business problem and work back to the architecture.
-
-My focus now is bringing agentic AI into that kind of environment responsibly. That means building with Claude Code inside multi-agent workflows, and setting the guardrails teams need to ship that way safely: architecture, review, automated testing and deployment risk analysis.
+I practice agentic AI engineering: a new way to build software, held to the same standards. I've spent nearly 25 years solving technical and business problems, building software where mistakes are expensive: pipelines, mining, energy, clinical trials, telecom, banking and education. I trained in both computer science and commerce, so I start with the business problem and work back to the architecture. Earlier, I was a lead consultant at Thoughtworks, and agile practices and test-first delivery have stayed with me since.
 
 Most of my client work lives in private repositories, so this profile is where I'm starting to share the patterns and tooling behind it.
+
+## Projects
+
+- **[scoped-google-drive-mcp](https://github.com/mwhesse42/scoped-google-drive-mcp)** · C# / .NET MCP server that gives an AI agent access only to the Google Drive files and folders you share with it. Google's official Drive MCP server asks for read access to your whole Drive; this one signs in as a Google service account, so access is granted and revoked through Drive sharing. It has a read-only mode, unit tests against a mocked Drive client, and CI.
+  - Write-up: [I treated Claude like a coworker: shared one folder, nothing else](https://www.linkedin.com/pulse/i-treated-claude-like-coworker-shared-one-folder-nothing-hesse-qzxyc/)
 
 ## What I'm doing now
 
@@ -30,10 +33,6 @@ My consulting company: full-stack custom software, from C#/.NET back ends on AWS
 ## Work with me
 
 Through Bedrock IT I take on selected consulting work: full-stack custom software on C#/.NET and React, and helping teams adopt agentic AI development: written specs, tests first, and agent review before human approval. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/mwhesse/).
-
-## Projects
-
-- **[scoped-google-drive-mcp](https://github.com/mwhesse42/scoped-google-drive-mcp)** · C# / .NET MCP server that gives an AI agent access only to the Google Drive files and folders you share with it. The standard Drive connectors ask for your whole Drive; this one signs in as a Google service account, so access is granted and revoked through Drive sharing. It has a read-only mode, unit tests against a mocked Drive client, and CI.
 
 ## How I work
 
